@@ -16,7 +16,7 @@ Prices proposed by the Optimistic Oracle will not be sent to the DVM unless it i
 
 
 ## What are the things I need to setup in my development environment?
-**Required:**
+### Required:
 
 **Software-**
 * Visual Studio Code
@@ -35,6 +35,8 @@ Prices proposed by the Optimistic Oracle will not be sent to the DVM unless it i
 * Gas for respected network
 * AX token
 * Connection of multiple block chain networks (SX network, Polygon)
+
+***
 
 **Step 1:**
 
@@ -70,6 +72,8 @@ Prices proposed by the Optimistic Oracle will not be sent to the DVM unless it i
 
 * Look at assigned tickets on Jira and start working on them.
 * If you have any questions on the ticket assigned, please feel free to reach out to your superior.
+
+***
 
 ## Tutorial References
 > https://github.com/SportsToken/contracts
